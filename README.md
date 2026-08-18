@@ -1,4 +1,4 @@
-# Hi, I'm Muhammad Habib 
+# Hi, I'm Muhammad Habib 👋
 
 ### Full-Stack Developer | Software Engineer | AI/ML Engineer | Data Analyst | Web Scraping & Automation Specialist
 
@@ -222,7 +222,7 @@ I develop complete applications by combining modern frontend interfaces, backend
 
 ## ⚙️ Software Engineering
 
-I build structured, maintainable software systems with a focus on clean architecture, reusable components, testing, APIs, and practical problem solving.
+I build structured, maintainable software systems with a focus on clean architecture, reusable components, APIs, and practical problem solving.
 
 ## 🤖 AI & Machine Learning
 
@@ -292,11 +292,13 @@ I develop Python-based automation solutions for:
 
 ---
 
-# 📊 GitHub Stats
+# 📂 GitHub Activity
 
-![Muhammad Habib's GitHub Stats](https://github-readme-stats.vercel.app/api?username=muhammad-habib513\&show_icons=true\&hide_border=true)
+Explore my repositories to see practical projects across:
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=muhammad-habib513\&layout=compact\&hide_border=true)
+**Full-Stack Development • Software Engineering • AI/ML • Data Science • Data Analysis • Web Scraping • Automation**
+
+Each featured repository demonstrates hands-on implementation of real applications, APIs, intelligent systems, data workflows, and automation tools.
 
 ---
 
