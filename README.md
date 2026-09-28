@@ -1,4 +1,4 @@
-# Hi, I'm Muhammad Habib 👋
+# Hi, I'm Muhammad Habib 
 
 ### Full-Stack Developer | Software Engineer | AI/ML Engineer | Data Analyst | Web Scraping & Automation Specialist
 
@@ -8,7 +8,7 @@ My work includes web applications, backend APIs, AI-powered systems, machine-lea
 
 ---
 
-## 🚀 Fields & Services
+##  Fields & Services
 
 * Full-Stack Development
 * Software Engineering
@@ -80,7 +80,7 @@ My work includes web applications, backend APIs, AI-powered systems, machine-lea
 
 ---
 
-# 🌟 Featured Projects
+#  Featured Projects
 
 ## 🌱 AgriAssist 2.0 — AI-Powered Agriculture Platform
 
@@ -214,7 +214,7 @@ A C++ implementation of a complete **lossless data-compression and decompression
 
 ---
 
-# 🧩 Areas I Work In
+#  Areas I Work In
 
 ## 🌐 Full-Stack Development
 
